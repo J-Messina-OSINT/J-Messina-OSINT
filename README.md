@@ -3,6 +3,8 @@
 **Open-source intelligence tradecraft, OPSEC-safe Python automation, Slavic linguistic collection, distributed RF/SDR monitoring, and cyber threat intelligence (CTI) research.**
 
 ---
+**Publication:** Long-form walkthroughs, system notes, and tradecraft essays live on **[Signal & Source](https://jmessinaosint.substack.com/)**.
+---
 
 ## Ecosystem Architecture
 
