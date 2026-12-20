@@ -24,7 +24,7 @@
 * **Automating passive collection and evidence handling?** Use **[`osint-python-automation`](https://github.com/J-Messina-OSINT/osint-python-automation)**.
 * **Working across Cyrillic and Latin Slavic sources?** See **[`slavic-osint-start-here`](https://github.com/J-Messina-OSINT/slavic-osint-start-here)**.
 * **Building distributed RF & SDR collection nodes?** Explore **[`distributed-rf-osint`](https://github.com/J-Messina-OSINT/distributed-rf-osint)**.
-* **Focused on Russian cybercrime/proxy attribution and isolated dark-web collection?** See **[`ru-darkweb-cti`](https://github.com/J-Messina-OSINT/ru-darkweb-cti)** *(staged privately pending thesis submission)*.
+* **Focused on Russian cybercrime/proxy attribution and isolated dark-web collection?** See **[`ru-darkweb-cti`](https://github.com/J-Messina-OSINT/ru-darkweb-cti)** *(private, pre-release)*.
 
 ---
 
